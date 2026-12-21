@@ -161,7 +161,7 @@ export const profiles: Record<Locale, ProfileContent> = {
     projects: [
       {
         title: "archlab",
-        year: "2026",
+        year: "2026.12",
         description:
           "34M 언어모델·10분 고정 GPU 예산에서 8라운드 자율 AI 아키텍처 탐색과 7nm 하드웨어 에너지 모델(HWSIM), QAT 실측까지 145건의 통제 실험과 정직한 부정 결과를 기록한 연구 프로젝트입니다.",
         stack: ["Python", "PyTorch"],
@@ -176,7 +176,7 @@ export const profiles: Record<Locale, ProfileContent> = {
       },
       {
         title: "AquaLauncher",
-        year: "2026",
+        year: "2026.07 — 2026.08",
         description:
           "서버 운영자가 배포한 manifest.json 하나로 모드, 리소스팩, 설정이 자동 동기화되는 마인크래프트 런처입니다. 공유 캐시, 멀티 로더(Fabric·Quilt·Forge·NeoForge), CLI 동기화 엔진을 함께 구현했습니다.",
         stack: ["Rust", "Tauri", "Svelte"],
@@ -184,7 +184,7 @@ export const profiles: Record<Locale, ProfileContent> = {
       },
       {
         title: "Desktop Calendar",
-        year: "2026",
+        year: "2026.02 — 2026.03",
         description:
           "바탕화면에 가볍게 띄워두고 시스템 트레이에서 스타일과 설정을 커스터마이징할 수 있는 데스크톱 캘린더입니다.",
         stack: ["Svelte", "Tauri", "Rust"],
@@ -192,7 +192,7 @@ export const profiles: Record<Locale, ProfileContent> = {
       },
       {
         title: "Custom Displayname",
-        year: "2025",
+        year: "2025.08 — 2026.06",
         description:
           "본인과 다른 플레이어의 닉네임을 Hex 색상과 서식 태그로 로컬에서 꾸밀 수 있는 마인크래프트 모드입니다. 클라이언트 전용으로 동작하며 Modrinth에 배포되어 있습니다.",
         stack: ["Java", "Fabric", "NeoForge"],
@@ -286,7 +286,7 @@ export const profiles: Record<Locale, ProfileContent> = {
     projects: [
       {
         title: "archlab",
-        year: "2026",
+        year: "2026.12",
         description:
           "Autonomous AI language model architecture search (8 rounds + Round 9), 7nm hardware energy modeling (HWSIM), and QAT measurements across 145 controlled experiments—documenting honest negative results under a fixed 10-minute GPU budget.",
         stack: ["Python", "PyTorch"],
@@ -301,7 +301,7 @@ export const profiles: Record<Locale, ProfileContent> = {
       },
       {
         title: "AquaLauncher",
-        year: "2026",
+        year: "2026.07 — 2026.08",
         description:
           "Multi-instance Minecraft launcher that syncs mods, resource packs, and configs automatically from a single server-hosted manifest.json. Built with shared caching, multi-loader support (Fabric, Quilt, Forge, NeoForge), and a sync CLI.",
         stack: ["Rust", "Tauri", "Svelte"],
@@ -309,7 +309,7 @@ export const profiles: Record<Locale, ProfileContent> = {
       },
       {
         title: "Desktop Calendar",
-        year: "2026",
+        year: "2026.02 — 2026.03",
         description:
           "Lightweight desktop calendar that sits quietly on your wallpaper with customizable appearance and settings from the system tray.",
         stack: ["Svelte", "Tauri", "Rust"],
@@ -317,7 +317,7 @@ export const profiles: Record<Locale, ProfileContent> = {
       },
       {
         title: "Custom Displayname",
-        year: "2025",
+        year: "2025.08 — 2026.06",
         description:
           "Client-side Minecraft mod for locally renaming yourself and other players with hex colors and formatting tags. Published on Modrinth.",
         stack: ["Java", "Fabric", "NeoForge"],
