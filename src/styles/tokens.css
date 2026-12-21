@@ -1,0 +1,19 @@
+/* Mirrors Figma local variable collection: Portfolio Tokens (Light) */
+:root {
+  --bg-page: #fafaf9;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3f2ee;
+
+  --text-primary: #141413;
+  --text-secondary: #575652;
+  --text-muted: #87857f;
+
+  --border-subtle: #e6e4dd;
+  --border-strong: #cfcdc4;
+
+  --font-sans: "IBM Plex Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --column-width: 680px;
+  --section-gap: 64px;
+}
