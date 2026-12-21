@@ -121,7 +121,7 @@ export const profiles: Record<Locale, ProfileContent> = {
   ko: {
     pageTitle: "송민규 (@haedal)",
     domain: "haed.al",
-    avatar: "/favicon.png?v=3",
+    avatar: "./favicon.png?v=3",
     avatarAlt: "송민규 프로필 사진",
     name: "송민규",
     handle: "@haedal",
@@ -246,7 +246,7 @@ export const profiles: Record<Locale, ProfileContent> = {
   en: {
     pageTitle: "Mingyu Song (@haedal)",
     domain: "haed.al",
-    avatar: "/favicon.png?v=3",
+    avatar: "./favicon.png?v=3",
     avatarAlt: "Mingyu Song profile photo",
     name: "Mingyu Song",
     handle: "@haedal",
