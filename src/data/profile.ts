@@ -184,11 +184,11 @@ export const profiles: Record<Locale, ProfileContent> = {
         title: "화보",
         year: "2024.07 — 2026.12",
         description:
-          "‘화이트보드’를 줄여 이름 붙인 무한 캔버스 드로잉 프로젝트입니다. 기초 프로토타입부터 하드웨어 가속 엔진까지 세 번의 버전을 거치며 발전시켰습니다.",
+          "‘화이트보드’를 줄여 이름 붙인 무한 캔버스 드로잉 프로젝트입니다. 기초 프로토타입부터 하드웨어 가속 엔진까지 버전을 거듭하며 발전시켰습니다.",
         versions: [
           { version: "v1", summary: "기초적인 드로잉 프로토타입" },
           { version: "v2", summary: "레이어 등 편집 기능을 추가한 버전" },
-          { version: "v3", summary: "하드웨어 가속화를 적용한 가장 안정적인 버전" },
+          { version: "v4", summary: "하드웨어 가속화를 적용한 가장 안정적인 버전" },
         ],
         stack: ["TypeScript", "WebGPU", "WebGL2"],
       },
@@ -321,11 +321,11 @@ export const profiles: Record<Locale, ProfileContent> = {
         title: "Hwabo (화보)",
         year: "2024.07 — 2026.12",
         description:
-          "An infinite-canvas whiteboard drawing project (named by shortening “whiteboard” in Korean), evolved across three versions from an early prototype to a hardware-accelerated engine.",
+          "An infinite-canvas whiteboard drawing project (named by shortening “whiteboard” in Korean), evolved from an early prototype to a hardware-accelerated engine.",
         versions: [
           { version: "v1", summary: "Basic drawing prototype" },
           { version: "v2", summary: "Added layers and core editing features" },
-          { version: "v3", summary: "Most stable version with hardware acceleration" },
+          { version: "v4", summary: "Most stable version with hardware acceleration" },
         ],
         stack: ["TypeScript", "WebGPU", "WebGL2"],
       },
