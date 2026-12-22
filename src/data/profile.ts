@@ -191,6 +191,14 @@ export const profiles: Record<Locale, ProfileContent> = {
           { version: "v4", summary: "하드웨어 가속화를 적용한 가장 안정적인 버전" },
         ],
         stack: ["TypeScript", "WebGPU", "WebGL2"],
+        href: "https://whiteboard.haed.al",
+        links: [
+          {
+            label: "whiteboard.haed.al",
+            href: "https://whiteboard.haed.al",
+            icon: "web",
+          },
+        ],
       },
       {
         title: "AquaLauncher",
@@ -328,6 +336,14 @@ export const profiles: Record<Locale, ProfileContent> = {
           { version: "v4", summary: "Most stable version with hardware acceleration" },
         ],
         stack: ["TypeScript", "WebGPU", "WebGL2"],
+        href: "https://whiteboard.haed.al",
+        links: [
+          {
+            label: "whiteboard.haed.al",
+            href: "https://whiteboard.haed.al",
+            icon: "web",
+          },
+        ],
       },
       {
         title: "AquaLauncher",

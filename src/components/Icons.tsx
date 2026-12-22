@@ -1,5 +1,5 @@
 export type LinkIconName = "mail" | "github";
-export type ShortcutIconName = "report" | "modrinth" | "github";
+export type ShortcutIconName = "report" | "modrinth" | "github" | "web";
 
 interface IconProps {
   className?: string;
@@ -139,6 +139,23 @@ export function LinkIcon({ name, className }: { name: LinkIconName; className?: 
   }
 }
 
+export function GlobeIcon({ className }: IconProps) {
+  return (
+    <svg
+      className={className}
+      width="13"
+      height="13"
+      viewBox="0 0 14 14"
+      fill="none"
+      aria-hidden="true"
+    >
+      <circle cx="7" cy="7" r="5" stroke="currentColor" strokeWidth="1.15" />
+      <ellipse cx="7" cy="7" rx="2.35" ry="5" stroke="currentColor" strokeWidth="1.1" />
+      <path d="M2.2 7H11.8" stroke="currentColor" strokeWidth="1.1" />
+    </svg>
+  );
+}
+
 export function ShortcutIcon({
   name,
   className,
@@ -153,6 +170,8 @@ export function ShortcutIcon({
       return <ModrinthIcon className={className} />;
     case "github":
       return <GitHubIcon className={className} />;
+    case "web":
+      return <GlobeIcon className={className} />;
   }
 }
 
